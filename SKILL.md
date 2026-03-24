@@ -79,7 +79,7 @@ openclaw config set plugins.load.paths '[]'
 
 **This is the #1 cause of weixin channel not starting.**
 
-OpenClaw's `hasMeaningfulChannelConfig()` considers a channel "unconfigured" if its config section only has `"enabled": true"`. When this happens, the plugin loads in "setup-runtime" mode — it registers for config/schema purposes but the gateway **never starts its accounts**.
+OpenClaw's `hasMeaningfulChannelConfig()` considers a channel "unconfigured" if its config section only has `"enabled": true`. When this happens, the plugin loads in "setup-runtime" mode — it registers for config/schema purposes but the gateway **never starts its accounts**.
 
 **Check your config:**
 
